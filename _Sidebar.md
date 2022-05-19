@@ -30,6 +30,9 @@
     <li>
       <a href="https://github.com/dduckddack-coinTalk/drawing">도화지</a>
     </li>
+    <li>
+      <a href="https://github.com/dduckddack-coinTalk/news">뉴스</a>
+    </li>
   </ul>
 </details>
 
