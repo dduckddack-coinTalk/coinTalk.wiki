@@ -30,9 +30,6 @@
     <li>
       <a href="https://github.com/dduckddack-coinTalk/drawing">도화지</a>
     </li>
-    <li>
-      <a href="https://github.com/dduckddack-coinTalk/news">뉴스</a>
-    </li>
   </ul>
 </details>
 
@@ -52,6 +49,9 @@
       <a href="">(BE)채팅방 </a>
     </li>
     <li>
+      <a href="">(BE)뉴스</a>
+    </li>
+    <li>
       <a href="">(BE)도화지 </a>
     </li>
   </ul>
@@ -64,6 +64,18 @@
       <a
         href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/API-%EB%8F%84%ED%99%94%EC%A7%80"
         >도화지</a
+      >
+    </li>
+    <li>
+      <a
+        href=""
+        >채팅방</a
+      >
+    </li>
+    <li>
+      <a
+        href=""
+        >뉴스</a
       >
     </li>
   </ul>
