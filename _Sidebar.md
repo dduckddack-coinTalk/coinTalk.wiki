@@ -78,6 +78,12 @@
         >뉴스</a
       >
     </li>
+    <li>
+      <a
+        href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/API-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%A0%88%EC%9D%B4%ED%81%AC"
+        >데이터 레이크</a
+      >
+    </li>
   </ul>
 </details>
 <details>
