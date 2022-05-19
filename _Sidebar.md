@@ -36,7 +36,7 @@
   <ul>
     <li>
       <a
-        href="https://github.com/dduckddack-coinTalk/front/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8E%99---%EC%BD%94%EC%9D%B8-%EA%B2%80%EC%83%89"
+        href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8E%99-%EC%BD%94%EC%9D%B8%EA%B2%80%EC%83%89"
         >코인 검색</a
       >
     </li>
@@ -100,39 +100,6 @@
   <summary>🏃🏼‍♀️ &nbsp;데일리 스크럼</summary>
   <ul>
     <li>
-      <a href="https://github.com/dduckddack-coinTalk/front">0502</a>
-    </li>
-    <li>
-      <a href="https://github.com/dduckddack-coinTalk/front">0503</a>
-    </li>
-    <li>
-      <a href="https://github.com/dduckddack-coinTalk/front">0504</a>
-    </li>
-    <li>
-      <a href="https://github.com/dduckddack-coinTalk/front">0505</a>
-    </li>
-    <li>
-      <a href="https://github.com/dduckddack-coinTalk/front">0506</a>
-    </li>
-    <li>
-      <a href="https://github.com/dduckddack-coinTalk/front">0507</a>
-    </li>
-    <li>
-      <a href="https://github.com/dduckddack-coinTalk/front">0508</a>
-    </li>
-    <li>
-      <a href="https://github.com/dduckddack-coinTalk/front">0509</a>
-    </li>
-    <li>
-      <a href="https://github.com/dduckddack-coinTalk/front">0510</a>
-    </li>
-  </ul>
-</details>
-
-<details>
-  <summary>🏃🏼‍♀️ &nbsp; 데모 영상</summary>
-  <ul>
-    <li>
       <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/0502"
         >0502</a
       >
@@ -175,6 +142,17 @@
     <li>
       <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/0510"
         >0510</a
+      >
+    </li>
+  </ul>
+</details>
+
+<details>
+  <summary>🏃🏼‍♀️ &nbsp; 데모 영상</summary>
+  <ul>
+    <li>
+      <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/0502"
+        >발표</a
       >
     </li>
   </ul>
