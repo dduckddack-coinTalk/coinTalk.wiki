@@ -49,7 +49,7 @@
       <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8E%99---%EC%B1%84%ED%8C%85%EB%B0%A9">(BE)채팅방 </a>
     </li>
     <li>
-      <a href="">(BE)뉴스</a>
+      <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8E%99---%EB%89%B4%EC%8A%A4">(BE)뉴스</a>
     </li>
     <li>
       <a href="">(BE)도화지 </a>
