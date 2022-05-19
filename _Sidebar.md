@@ -1,4 +1,6 @@
-<h1><a href="https://github.com/dduckddack-coinTalk/coinTalk">⭐️코인톡</a></h1>
+<h1>
+  <a href="https://github.com/dduckddack-coinTalk/coinTalk">⭐️ &nbsp;코인톡</a>
+</h1>
 <details>
   <summary>🖥 &nbsp;도메인</summary>
   <ul>
