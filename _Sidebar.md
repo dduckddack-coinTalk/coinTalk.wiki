@@ -55,7 +55,7 @@
 </details>
 
 <details>
-  <summary>API</summary>
+  <summary>📜 &nbsp;API</summary>
   <ul>
     <li>
       <a
