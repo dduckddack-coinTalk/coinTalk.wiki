@@ -2,7 +2,7 @@
 <h1>🔔테크스펙</h1>
 <ul>
   <li>
-    <a herf="">실시간 코인 디스플레이</a>
+    <a herf="https://github.com/dduckddack-coinTalk/front/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8E%99---%EC%BD%94%EC%9D%B8-%EA%B2%80%EC%83%89">실시간 코인 디스플레이</a>
   </li>
 </ul>
 
