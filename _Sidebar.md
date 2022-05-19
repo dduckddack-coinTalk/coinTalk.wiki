@@ -36,7 +36,7 @@
   <ul>
     <li>
       <a
-        href="https://github.com/dduckddack-coinTalk/front/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8E%99---%EC%BD%94%EC%9D%B8-%EA%B2%80%EC%83%89"
+        href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8E%99-%EC%BD%94%EC%9D%B8%EA%B2%80%EC%83%89"
         >코인 검색</a
       >
     </li>
