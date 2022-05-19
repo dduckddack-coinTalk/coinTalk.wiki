@@ -89,10 +89,14 @@
   <summary>🧤 &nbsp;규칙</summary>
   <ul>
     <li>
-      <a href="https://github.com/dduckddack-coinTalk/front">Ground Rule</a>
+      <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/Ground-Rule"
+        >Ground Rule</a
+      >
     </li>
     <li>
-      <a href="https://github.com/dduckddack-coinTalk/front">Commit Rule</a>
+      <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/Commit-Rule"
+        >Commit Rule</a
+      >
     </li>
   </ul>
 </details>
