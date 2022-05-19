@@ -74,7 +74,7 @@
     </li>
     <li>
       <a
-        href=""
+        href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/API-news"
         >뉴스</a
       >
     </li>
