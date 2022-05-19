@@ -68,7 +68,7 @@
     </li>
     <li>
       <a
-        href=""
+        href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/API-%EC%B1%84%ED%8C%85"
         >채팅방</a
       >
     </li>
