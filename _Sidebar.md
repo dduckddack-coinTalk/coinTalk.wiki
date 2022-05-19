@@ -152,9 +152,20 @@
     </li>
   </ul>
 </details>
+<details>
+  <summary>📨 &nbsp; Docs</summary>
+  <ul>
+    <li>
+      <a
+        href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/%EA%B8%B0%EC%88%A0%EB%AC%B8%EC%84%9C---SSL-%EC%9D%B8%EC%A6%9D-%EB%B0%A9%EB%B2%95"
+        >SSL 인증 방법</a
+      >
+    </li>
+  </ul>
+</details>
 
 <details>
-  <summary>🏃🏼‍♀️ &nbsp; 데모 영상</summary>
+  <summary>🎁 &nbsp; 데모 영상</summary>
   <ul>
     <li>
       <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/0502"
