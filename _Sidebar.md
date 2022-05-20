@@ -52,16 +52,16 @@
       <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8E%99---%EB%89%B4%EC%8A%A4">(BE)뉴스</a>
     </li>
     <li>
-      <a href="">(BE)도화지 </a>
+      <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8C%A9-%EB%8F%84%ED%99%94%EC%A7%80">(BE)도화지 </a>
     </li>
     <li>
       <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8C%A9-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%A0%88%EC%9D%B4%ED%81%AC">(BE)데이터 레이크 </a>
     </li>
     <li>
-      <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8C%A9-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%A0%88%EC%9D%B4%ED%81%AC">(BE)슬렉 봇 </a>
+      <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8C%A9-%EC%8A%AC%EB%A0%89-%EB%B4%87">(BE)슬렉 봇 </a>
     </li>
     <li>
-      <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8C%A9-%EB%8D%B0%EC%9D%B4%ED%84%B0-%EB%A0%88%EC%9D%B4%ED%81%AC">(BE)게이트웨이 </a>
+      <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8C%A9-%EA%B2%8C%EC%9D%B4%ED%8A%B8%EC%9B%A8%EC%9D%B4">(BE)게이트웨이 </a>
     </li>
   </ul>
 </details>
