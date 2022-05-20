@@ -186,13 +186,3 @@
   </ul>
 </details>
 
-<details open>
-  <summary>🎁 &nbsp; 데모 영상</summary>
-  <ul>
-    <li>
-      <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/0502"
-        >발표</a
-      >
-    </li>
-  </ul>
-</details>
