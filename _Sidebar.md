@@ -43,7 +43,7 @@
       >
     </li>
     <li>
-      <a href="">(BE)회원 </a>
+      <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/%ED%85%8C%ED%81%AC-%EC%8A%A4%ED%8E%99-%EC%9C%A0%EC%A0%80-%EC%84%9C%EB%B9%84%EC%8A%A4">(BE)회원 </a>
     </li>
     <li>
       <a href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/%ED%85%8C%ED%81%AC%EC%8A%A4%ED%8E%99---%EC%B1%84%ED%8C%85%EB%B0%A9">(BE)채팅방 </a>
