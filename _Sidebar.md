@@ -71,6 +71,12 @@
   <ul>
     <li>
       <a
+        href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/API-%EC%9C%A0%EC%A0%80-%EC%84%9C%EB%B9%84%EC%8A%A4"
+        >유저서비스</a
+      >
+    </li>
+    <li>
+      <a
         href="https://github.com/dduckddack-coinTalk/coinTalk/wiki/API-%EB%8F%84%ED%99%94%EC%A7%80"
         >도화지</a
       >
